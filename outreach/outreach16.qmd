@@ -1,12 +1,12 @@
 ---
-title: "Library Display"
-date: 2025/8/1
+title: "Podcast"
+date: 2026/5/28
 categories: 
-- outreach
-- UNR Museum of Natural History
-- general public
-- library
+- media
+- podcast
 
 
 ---
-<img src="../images/outreach16.jpg" width="400" height="300">
+<img src="../images/outreach18.png" width="400" height="300">
+
+I was on the Hitchcock Center for Chemical Ecology Podcast to talk about my winding path to becoming a scientist and researcher. 

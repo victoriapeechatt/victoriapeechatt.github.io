@@ -1,0 +1,14 @@
+---
+title: "Labor Organizing Workshop"
+date: 2026/7/28
+format: html
+css: styles.css
+categories: 
+- workshop
+- UAW
+- organizing
+
+---
+<img src="../images/workshopuaw.jpg" width="300" height="400">
+
+I co-led a workshop at UAW Summer School titled: Turning Worker Power into Political Leverage

@@ -46,8 +46,6 @@ Undergraduate Research, Social Justice Literature Seminar, African American Poet
 
 </p>
 
-</br>
-
 <hr>
 
 ### Awards
@@ -159,14 +157,13 @@ Undergraduate Research, Social Justice Literature Seminar, African American Poet
     <td style="width:25%; text-align:left;">$174,000</td>
   </tr>
 </table>
-</br>
 
 <hr>
 
 ### Publications
 
 
-<p>McKeegan, K.J., Muchoney, N.D., <b>Peechatt, V,</b> Dyer LA., Teglas MB, Smilanich A.M. (2026) Low variability in the capsid gene of a generalist densovirus across lepidopteran hosts and geographic regions. <i>Archives of Virology</i> 171, 302. <a href="https://doi.org/10.1007/s00705-026-06765-4" target="_blank">https://doi.org/10.1007/s00705-026-06765-4</a>
+<p>McKeegan K.J., Muchoney N.D., <b>Peechatt V,</b> Dyer LA., Teglas MB, Smilanich A.M. (2026) Low variability in the capsid gene of a generalist densovirus across lepidopteran hosts and geographic regions. <i>Archives of Virology</i> 171, 302. <a href="https://doi.org/10.1007/s00705-026-06765-4" target="_blank">https://doi.org/10.1007/s00705-026-06765-4</a>
 
 <p>Christensen T, Smilanich AM, Carper A, <b>Peechatt V</b>, Bowers MD, Forister ML, Teglas MB, Hurtado P, Dyer LA. (2025) Disease from leaves to landscapes: viral hotspots are determined by spatial arrangement and phytochemistry of host plants in specialist caterpillars. <i>Proceedings of the Royal Society B</i> 292: 20242753. <a href="https://doi.org/10.1098/rspb.2024.2753" target="_blank"> https://doi.org/10.1098/rspb.2024.2753 </a>
 </p>
@@ -174,8 +171,6 @@ Undergraduate Research, Social Justice Literature Seminar, African American Poet
 <hr>
 
 ### Experience
-
-</br>
 
 <p style="text-align:left;">
 
@@ -201,9 +196,7 @@ expression by hosting free, multicultural, cross-disciplinary programs
 at Alphabet City, Pittsburgh.
 
 </p>
-
-</br></br>
-
+</br>
 <p style="text-align:left;">
 
 <img src="images/dhiranalogo.png" width="200px&quot;" align="left" hspace="10px" vspace="10px"/>
@@ -278,7 +271,7 @@ poetry (since 2011)
 
 <p style="text-align:left;">
 
-From August to November 2026, I helped organize one of the first statewide campaigns to get out the vote at UNR and UNLV. By mobilizing a broad coalition of graduate workers, undergrads, and campus community members, we reached 15,000 people on our campuses and they committed to vote in the midterm elections for pro-immigrant, pro-labor, and pro-education candidates. You can read more about these efforts <a href="https://www.rgj.com/story/opinion/2026/11/05/how-nevadas-researchers-and-grad-workers-turned-out-the-vote-opinion/92624720007/">here</a> or <a href="https://elkodaily.com/news/state-regional/nevada/article_9a392a68-880e-51b6-9835-785d54faf37d.html">here</a>. 
+From August to November 2026, I helped organize one of the first statewide campaigns to get out the vote at UNR and UNLV. By mobilizing a broad coalition of graduate workers, undergrads, and campus community members, we reached 15,000 people on our campuses and they committed to vote in the midterm elections for pro-immigrant, pro-labor, and pro-education candidates. You can read more about these efforts <a href="https://www.rgj.com/story/opinion/2026/11/05/how-nevadas-researchers-and-grad-workers-turned-out-the-vote-opinion/92624720007/" target="_blank" rel="noopener">here</a> or <a href="https://elkodaily.com/news/state-regional/nevada/article_9a392a68-880e-51b6-9835-785d54faf37d.html" target="_blank" rel="noopener">here</a>. 
 
 </p>
 

@@ -1,0 +1,11 @@
+---
+title: "Day at the Museum"
+date: 2024/10/19
+categories: 
+- outreach
+- UNR Museum of Natural History
+- general public
+
+
+---
+<img src="../images/outreach19.jpeg" width="400" height="300">

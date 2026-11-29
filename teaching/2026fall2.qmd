@@ -1,0 +1,12 @@
+---
+title: "Principles of Biological Investigations Lab"
+date: 2026/9/15
+format: html
+css: styles.css
+categories: 
+- teaching
+- UNR
+- undergraduate
+
+---
+<img src="../images/2026fall2.jpg" width="400" height="300">

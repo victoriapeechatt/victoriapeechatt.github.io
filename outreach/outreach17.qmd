@@ -1,0 +1,13 @@
+---
+title: "Yerington Field Trip"
+date: 2026/5/12
+categories: 
+- outreach
+- UNR Museum of Natural History
+- elementary
+- rural
+- Walker River Basin
+
+
+---
+<img src="../images/outreach17.jpg" width="400" height="300">
