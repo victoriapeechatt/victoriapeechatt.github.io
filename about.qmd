@@ -61,7 +61,7 @@ Undergraduate Research, Social Justice Literature Seminar, African American Poet
   <tr>
     <td style="width:15%"></td>
     <td style="width:60%; text-align:left;">Lepidopterists' Society Scholarship (with Clare Dittemore)</td>
-    <td style="width:25%; text-align:left;">$2,000</td>
+    <td style="width:25%; text-align:left;">$1,000</td>
   </tr>
   <tr>
     <td style="width:15%"></td>
@@ -69,6 +69,10 @@ Undergraduate Research, Social Justice Literature Seminar, African American Poet
     <td style="width:25%; text-align:left;">$750</td>
   </tr>
   <tr>
+    <td style="width:15%"></td>
+    <td style="width:60%; text-align:left;">Robert L. Helms Endowed Scholarship, UNR</td>
+    <td style="width:25%; text-align:left;">$550</td>
+  </tr>
   <tr>
     <td style="width:15%">2025</td>
     <td style="width:60%; text-align:left;">Scientist Exchange Fellowship, Earthwatch Institute</td>
@@ -109,7 +113,7 @@ Undergraduate Research, Social Justice Literature Seminar, African American Poet
     <td style="width:60%; text-align:left;">Trad Rock Climbing Festival Scholarship, Flash Foxy</td>
     <td style="width:25%; text-align:left;">$500</td>
   </tr>
-    <tr>
+<tr>
     <td style="width:15%">2023</td>
     <td style="width:60%; text-align:left;">Graduate Research Assistantship, University of Nevada, Reno</td>
     <td style="width:25%; text-align:left;">$22,500 + tuition waiver</td>
@@ -161,7 +165,9 @@ Undergraduate Research, Social Justice Literature Seminar, African American Poet
 
 ### Publications
 
-</br> 
+
+<p>McKeegan, K.J., Muchoney, N.D., <b>Peechatt, V,</b> Dyer LA., Teglas MB, Smilanich A.M. (2026) Low variability in the capsid gene of a generalist densovirus across lepidopteran hosts and geographic regions. <i>Archives of Virology</i> 171, 302. <a href="https://doi.org/10.1007/s00705-026-06765-4" target="_blank">https://doi.org/10.1007/s00705-026-06765-4</a>
+
 <p>Christensen T, Smilanich AM, Carper A, <b>Peechatt V</b>, Bowers MD, Forister ML, Teglas MB, Hurtado P, Dyer LA. (2025) Disease from leaves to landscapes: viral hotspots are determined by spatial arrangement and phytochemistry of host plants in specialist caterpillars. <i>Proceedings of the Royal Society B</i> 292: 20242753. <a href="https://doi.org/10.1098/rspb.2024.2753" target="_blank"> https://doi.org/10.1098/rspb.2024.2753 </a>
 </p>
 
@@ -268,6 +274,17 @@ poetry (since 2011)
 
 ### Side Quests
 
+#### Civic Engagement 
+
+<p style="text-align:left;">
+
+From August to November 2026, I helped organize one of the first statewide campaigns to get out the vote at UNR and UNLV. By mobilizing a broad coalition of graduate workers, undergrads, and campus community members, we reached 15,000 people on our campuses and they committed to vote in the midterm elections for pro-immigrant, pro-labor, and pro-education candidates. You can read more about these efforts <a href="https://www.rgj.com/story/opinion/2026/11/05/how-nevadas-researchers-and-grad-workers-turned-out-the-vote-opinion/92624720007/">here</a> or <a href="https://elkodaily.com/news/state-regional/nevada/article_9a392a68-880e-51b6-9835-785d54faf37d.html">here</a>. 
+
+</p>
+
+<img src="images/gotv.jpg" width="400px"/> </br> </br>
+<img src="images/activism4.jpg" width="400px"/> </br> </br>
+
 #### Community Science 
 
 <p style="text-align:left;">
@@ -315,13 +332,11 @@ became champions of the Reno City A League (Spring 2023).
 My sister and I road tripped across the United States in 2021 while I
 was moving to Reno. It was an awesome drive and we took the opportunity
 to see as much as we could along the way. I wrote about our trip which
-you can access below through PolarSteps.
+you can access below through <a href="https://www.polarsteps.com/VictoriaPeechatt/4189822-the-adventures-of-victoria-annie-and-shadowfax">PolarSteps</a>.
 
 </p>
 
-<iframe width="400" height="300" src="https://www.polarsteps.com/VictoriaPeechatt/4189822-the-adventures-of-victoria-annie-and-shadowfax/embed">
-
-</iframe>
+<img src="images/roadtrip.png" width="400px"/> </br> </br>
 
 #### Motion Capture for a Short Film
 
@@ -333,8 +348,6 @@ Classical Dance form that originated over 2000 years ago by
 choreographing a segment and getting motion captured.
 
 </p>
-
-</br>
 
 <img src="images/mocap.jpg" width="400px"/> </br>
 
