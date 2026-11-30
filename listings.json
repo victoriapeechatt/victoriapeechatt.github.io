@@ -1,39 +1,33 @@
 [
   {
-    "listing": "/teaching.html",
+    "listing": "/acknowledgements.html",
     "items": [
-      "/teaching/2026fall1.html",
-      "/teaching/2026fall2.html",
-      "/teaching/2026uaw.html",
-      "/teaching/2026spring1.html",
-      "/teaching/2026spring2.html",
-      "/mentorship/lindsey.html",
-      "/teaching/2024july.html",
-      "/teaching/2024spring1.html",
-      "/teaching/2024spring2.html",
-      "/mentorship/anna.html"
-    ]
-  },
-  {
-    "listing": "/research.html",
-    "items": [
-      "/research/psitpref.html",
-      "/research/vtg.html",
-      "/research/ECgradient.html"
+      "/acknowledgements/ack1.html",
+      "/acknowledgements/ack5.html",
+      "/acknowledgements/ack3.html",
+      "/acknowledgements/ack4.html",
+      "/acknowledgements/ack2.html",
+      "/acknowledgements/ack6.html"
     ]
   },
   {
     "listing": "/outreach.html",
     "items": [
+      "/activism/activism10.html",
+      "/activism/activism8.html",
+      "/activism/activism7.html",
+      "/activism/activism6.html",
       "/outreach/outreach16.html",
       "/outreach/outreach17.html",
       "/outreach/outreach20.html",
+      "/activism/activism9.html",
       "/outreach/outreach15.html",
       "/activism/activism3.html",
       "/activism/activism2.html",
       "/outreach/outreach18.html",
       "/activism/activism4.html",
       "/outreach/outreachNABA2.html",
+      "/outreach/outreach21.html",
       "/activism/activism5.html",
       "/outreach/2025_1_BeeExpo.html",
       "/outreach/outreach1.html",
@@ -56,14 +50,26 @@
     ]
   },
   {
-    "listing": "/acknowledgements.html",
+    "listing": "/research.html",
     "items": [
-      "/acknowledgements/ack1.html",
-      "/acknowledgements/ack5.html",
-      "/acknowledgements/ack3.html",
-      "/acknowledgements/ack4.html",
-      "/acknowledgements/ack2.html",
-      "/acknowledgements/ack6.html"
+      "/research/psitpref.html",
+      "/research/vtg.html",
+      "/research/ECgradient.html"
+    ]
+  },
+  {
+    "listing": "/teaching.html",
+    "items": [
+      "/teaching/2026fall1.html",
+      "/teaching/2026fall2.html",
+      "/teaching/2026uaw.html",
+      "/teaching/2026spring1.html",
+      "/teaching/2026spring2.html",
+      "/mentorship/lindsey.html",
+      "/teaching/2024july.html",
+      "/teaching/2024spring1.html",
+      "/teaching/2024spring2.html",
+      "/mentorship/anna.html"
     ]
   }
 ]
