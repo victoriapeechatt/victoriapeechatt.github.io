@@ -1,0 +1,9 @@
+---
+title: "Canvassing in Reno"
+date: 2026/9/10
+categories: 
+- activism
+- civic engagement
+
+---
+<img src="../images/activism7.jpg" alt="" width="400" height="300">

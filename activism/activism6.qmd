@@ -1,0 +1,10 @@
+---
+title: "UAW Region 6 Summer School"
+date: 2026/7/26
+categories: 
+- activism
+- UAW
+- organizing
+
+---
+<img src="../images/activism6.png" alt="" width="500" height="400">

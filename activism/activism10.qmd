@@ -1,0 +1,9 @@
+---
+title: "Pizza at the Polls"
+date: 2026/10/3
+categories: 
+- activism
+- civic engagement
+
+---
+<img src="../images/activism9.jpg" alt="" width="400" height="300">

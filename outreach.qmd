@@ -7,7 +7,7 @@ listing:
     - "outreach/*.qmd"
     - "activism/*.qmd"
   type: grid
-  categories: true
+  categories: cloud
   sort: "date desc"
   date-format: iso
 css: styles.css

@@ -7,4 +7,4 @@ categories:
 - legislature
 
 ---
-<img src="../images/activism1.jpg" alt="" width="500" height="400">
+<img src="../images/activism1.jpg" alt="" width="400" height="300">
